@@ -22,7 +22,6 @@ jobs:
             python -m pip install --upgrade pip
             pip install -r requirements.txt
             pip install pytest pytest-django
-
         - name: Ejecutar pruebas con pytest
           run: |
             cd Sena
