@@ -15,7 +15,7 @@ jobs:
         - name: Configurar Python
           uses: actions/setup-python@v5
           with:
-            python-version: '3.14'
+            python-version: '3.12'
 
         - name: Instalar dependencias
           run: |
@@ -25,4 +25,4 @@ jobs:
         - name: Ejecutar pruebas con pytest
           run: |
             cd Sena
-            pytest apl/test.py --ds=config.settings
+            pytest apl/tests.py --ds=config.settings
